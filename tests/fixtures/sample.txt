@@ -1,0 +1,5 @@
+这是一篇简单的纯文本文件。
+它可以用来测试 TextConverter 的转换效果。
+
+DocuMark-CLI 可以将其转换为 Markdown 格式。
+非常适合中文文档处理。

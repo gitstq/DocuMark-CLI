@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book category="programming">
+    <title lang="en">Python Programming</title>
+    <author>John Doe</author>
+    <year>2024</year>
+    <price currency="USD">39.99</price>
+  </book>
+  <book category="science">
+    <title lang="zh">深度学习入门</title>
+    <author>李明</author>
+    <year>2025</year>
+    <price currency="CNY">89.00</price>
+  </book>
+</bookstore>

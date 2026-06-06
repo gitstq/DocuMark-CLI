@@ -1,0 +1,2 @@
+# Zero external dependencies! Python standard library only.
+# This file is informational. Just run: pip install documark-cli

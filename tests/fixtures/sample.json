@@ -1,0 +1,16 @@
+{
+  "project": "DocuMark-CLI",
+  "version": "1.0.0",
+  "author": "gitstq",
+  "languages": ["Python"],
+  "features": {
+    "converters": ["CSV", "JSON", "XML", "HTML", "YAML", "INI", "Text"],
+    "zero_dependency": true,
+    "cross_platform": true,
+    "batch_mode": true
+  },
+  "stats": {
+    "total_files": 8,
+    "lines_of_code": 0
+  }
+}

@@ -1,0 +1,22 @@
+# DocuMark-CLI Configuration (YAML)
+app:
+  name: DocuMark-CLI
+  version: 1.0.0
+  debug: false
+  author: gitstq
+
+converter:
+  formats:
+    - csv
+    - json
+    - xml
+    - html
+    - yaml
+    - ini
+    - text
+  default_encoding: utf-8
+
+output:
+  directory: ./output
+  overwrite: true
+  extension: .md
